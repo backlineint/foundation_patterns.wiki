@@ -22,6 +22,7 @@ For example, the header field for the Marketing Site Hero Section would have the
 * Save the form.
 * You will now be able to drag and drop the fields you created in your paragraph into the fields defined in the pattern.  This maps Drupal's data into the building block pattern we created.
 * Save the form.
+* You can now test the paragraph out by adding a paragraph reference field to a content type, and then adding some data.
 
 ### Exporting the Paragraph Type Configuration and Adding to the Configuration Module.
 

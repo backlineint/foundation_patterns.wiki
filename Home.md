@@ -1,3 +1,3 @@
-Foundation Patterns Theme
+## Foundation Patterns Theme
 
 [[Contributing|Contributing]]

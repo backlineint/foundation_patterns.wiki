@@ -21,7 +21,7 @@ If you have any issues with composer due to your local php version, you can shel
 
 Look at your twig template.  Find the lines of text or image path urls that are currently FPO, but will be replaced by field data from within Drupal. Highlight and cut, replace it with a twig print variable statement: {{ variable_name }}.  In your patterns.yml, write the variable as an element in the fields array, paste the FPO content into an attribute called preview.  Label the field declaration appropriately.
 
-### Prototype In Patternlab (fpsandbox.dev:8080/themes/foundation_patterns/pattern-lab/public/)
+### Prototype In Patternlab (http://fpsandbox.dev:8080/themes/foundation_patterns/pattern-lab/public/)
 
 * In your new pattern-lab/source directory, create a twig file.  with a {% include %} statment, this twig points to the twig template in the drupal directory.  twigNamespace aliases can be created or edited in pattern-lab/config/config.yml.  The yml file for preview data in pattern-lab is a simplified version of what is the pattern.yml file.
 ## Adding Paragraphs to the Configuration Module

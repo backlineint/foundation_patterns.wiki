@@ -3,6 +3,10 @@ https://github.com/backlineint/foundation-patterns-sandbox
 
 ## Forking The Repository For Development
 
+Create your fork, clone it into your local project directory and cd into foundation-patterns-sandbox.  Install docker if haven't already and follow the directions on the sandbox README. Start the docker container (from within the project directory) with docker-compose up -d.  
+
+If you have any issues with composer due to your local php version, you can shell into the docker container and manually run any of the commands from configure-dev.sh that didn't work.  You should see it in browser at http://fpsandbox.dev:8080
+
 ## Adding Patterns to the Theme
 
 ## Adding Paragraphs to the Configuration Module

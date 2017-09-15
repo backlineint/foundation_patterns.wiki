@@ -9,6 +9,21 @@ If you have any issues with composer due to your local php version, you can shel
 
 ## Adding Patterns to the Theme
 
+### New Building Block Directories
+
+* Create a new directories in foundations-patterns/pattern-lab/source/_patterns and foundations-patterns/templates/patterns, named for your chosen Foundation Building Block
+
+* On your chosen Foundation Building Block page (http://foundation.zurb.com/building-blocks/blocks/testimonial-slider.html, e.g.) copy the HTML into a twig template in your new directory within /templates.  copy the block's SASS into a scss file within the same directory.  
+
+* In order to get the sass-compiling task-runners to recognize the new scss file, you may need to make a small change a different, pre-existing template's sass file.  you should see that pre-existing template's CSS file update, and you also see a css file generated for your new template.  at this point, you can revert your change to the pre-existing template.
+
+* create a file named [your-template-directory].patterns.yml  Define the ui_pattern with the building block name, a label, a description, and a set of fields.  "use" will refer to the twig template in this component directory, libraries will refer to the component CSS file, or possibly to other ui_pattern declarations if this particular component is a child of another.
+
+Look at your twig template.  Find the lines of text or image path urls that are currently FPO, but will be replaced by field data from within Drupal. Highlight and cut, replace it with a twig print variable statement: {{ variable_name }}.  In your patterns.yml, write the variable as an element in the fields array, paste the FPO content into an attribute called preview.  Label the field declaration appropriately.
+
+### Prototype In Patternlab (fpsandbox.dev:8080/themes/foundation_patterns/pattern-lab/public/)
+
+* In your new pattern-lab/source directory, create a twig file.  with a {% include %} statment, this twig points to the twig template in the drupal directory.  twigNamespace aliases can be created or edited in pattern-lab/config/config.yml.  The yml file for preview data in pattern-lab is a simplified version of what is the pattern.yml file.
 ## Adding Paragraphs to the Configuration Module
 
 (Note: this section might instead belong in the [foundation patterns config wiki](https://github.com/backlineint/foundation_patterns_config))
